@@ -13,9 +13,8 @@ I'm a software developer and computer science student at UW–Madison. I like so
 
 **[Software engineering intern, May to August 2026](https://aws.amazon.com/connect/)**
 
-- Designed, built and tested a backend feature in Java for Amazon Connect, AWS’s cloud contact center service.
-- Owned the project end to end: requirements, design doc, design review, implementation, testing and a final live demo.
-- Extended an existing service API in a large production codebase that runs across multiple AWS regions.
+- Built progress tracking in Java for Amazon Connect’s cross-region replication, turning a 3-state status into percent complete, per-resource counts and an ETA.
+- Extended an existing production API to report progress for 10+ resource types in a single call.
 - Compared 5 designs, then used design review feedback to move to a simpler architecture before building.
 - Split the work into 6 code changes for team review, backed by unit tests and integration tests across 2 AWS regions.
 
