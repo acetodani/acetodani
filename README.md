@@ -16,8 +16,8 @@ I'm a software developer and computer science student at UW–Madison. I like so
 - Designed, built and tested a backend feature in Java for Amazon Connect, AWS’s cloud contact center service.
 - Owned the project end to end: requirements, design doc, design review, implementation, testing and a final live demo.
 - Extended an existing service API in a large production codebase that runs across multiple AWS regions.
-- Used design review feedback to move to a simpler architecture before building.
-- Wrote unit tests and multi-region integration tests, and took each change through team code review.
+- Compared 5 designs, then used design review feedback to move to a simpler architecture before building.
+- Split the work into 6 code changes for team review, backed by unit tests and integration tests across 2 AWS regions.
 
 Java, AWS Lambda, S3, DynamoDB, CDK, CloudWatch
 
