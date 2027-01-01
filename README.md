@@ -18,12 +18,10 @@ Previously, I interned at AWS, working in Java on Amazon Connect.
     <td width="110" align="center"><img src="assets/printer.svg" width="78" alt=""></td>
     <td><b>Design Innovation Lab, UW–Madison</b><br>I help build the system that runs 3D printing and fabrication at the campus makerspace, including the full-stack dashboard for the print queue.</td>
   </tr>
-  <tr>
-    <td width="110" align="center"><img src="assets/robot.svg" width="78" alt=""></td>
-    <td><b>Wisconsin Humanoids</b><br>Teleoperation, data collection and system integration for the AlohaMini robot.</td>
-  </tr>
 </table>
 
 I mostly work in **Java, Python, TypeScript and React**, with Docker, SQL and AWS around them.
+
+In my free time, I'm working on personal projects, taking photos or at the makerspace.
 
 <img src="assets/badger.gif" width="100%" alt="A pixel badger walking through the grass">
