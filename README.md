@@ -9,16 +9,7 @@ I'm a software developer and computer science student at UW–Madison. I like so
 
 [Website](https://almalaki.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/daniahalmalaki/) &nbsp;·&nbsp; [Email](mailto:almalaki.dev@gmail.com)
 
-## [Amazon Web Services](https://aws.amazon.com/connect/)
-
-**[Software engineering intern, May to August 2026](https://aws.amazon.com/connect/)**
-
-- Built progress tracking in Java for Amazon Connect’s cross-region replication, turning a 3-state status into percent complete, per-resource counts and an ETA.
-- Extended an existing production API to report progress for 10+ resource types in a single call.
-- Compared 5 designs, then used design review feedback to move to a simpler architecture before building.
-- Split the work into 6 code changes for team review, backed by unit tests and integration tests across 2 AWS regions.
-
-Java, AWS Lambda, S3, DynamoDB, CDK, CloudWatch
+Previously, I interned at AWS, working in Java on Amazon Connect.
 
 ## What I'm working on
 
