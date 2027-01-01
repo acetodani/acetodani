@@ -22,6 +22,6 @@ Previously, I interned at AWS, working in Java on Amazon Connect.
 
 I mostly work in **Java, Python, TypeScript and React**, with Docker, SQL and AWS around them.
 
-In my free time, I'm working on personal projects or at the makerspace. I'm also a hobbyist photographer who loves my Fujifilm, and I'm into homelabbing.
+In my free time, I'm probably at the makerspace repairing a 3D printer that was working fine yesterday. If not, I'm out with my Fujifilm, taking 200 photos to keep three. I've also been really into homelabbing recently, so now I'm my own unpaid IT department.
 
 <img src="assets/badger.gif" width="100%" alt="A pixel badger walking through the grass">
