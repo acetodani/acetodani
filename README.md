@@ -14,7 +14,7 @@ Previously, I interned at **Amazon Web Services**, working in Java on Amazon Con
 <table>
   <tr>
     <td width="110" align="center"><img src="assets/printer.svg" width="78" alt=""></td>
-    <td><b>Design Innovation Lab, UW–Madison</b><br>I help build the system that runs 3D printing and fabrication at the campus makerspace, including the full-stack dashboard for the print queue.</td>
+    <td><b>Design Innovation Lab, UW–Madison</b><br>I build software for the campus makerspace, including the dashboard that keeps its 3D print queue moving.</td>
   </tr>
 </table>
 
