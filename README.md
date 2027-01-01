@@ -9,8 +9,6 @@ I'm a software developer and computer science student at UW–Madison. I like so
 
 Previously, I interned at **Amazon Web Services**, working in Java on Amazon Connect.
 
-[Website](https://almalaki.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/daniahalmalaki/) &nbsp;·&nbsp; [Email](mailto:almalaki.dev@gmail.com)
-
 ## What I'm working on
 
 <table>
